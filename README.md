@@ -2,7 +2,7 @@
 
 A scroll-driven landing page for the São Paulo rock band Jardim Depressa, built with Next.js, GSAP, Lenis, and Motion.
 
-![Hero section of the Jardim Depressa landing page](docs/readme/hero.png)
+![Hero section of the Jardim Depressa landing page](docs/readme/hero.jpg)
 
 **Live demo:** [jd-landing-demo.vercel.app](https://jd-landing-demo.vercel.app)
 
